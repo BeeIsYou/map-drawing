@@ -1,5 +1,5 @@
 {
-  "format": "POSITION_COLOR_TEX_LIGHTMAP",
+  "format": "POSITION_TEX_LIGHTMAP_COLOR",
   "mode": "QUADS",
   "bufferSize": "SMALL",
   "layers": [
