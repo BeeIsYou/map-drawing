@@ -1,0 +1,19 @@
+{
+  "item.mapwright.spyglass.use_tooltip": "Атакуйте під час споглядання, щоб розмістити тимчасову шпильку",
+  "key.categories.mapwright": "Mapwright",
+  "key.mapwright.brush": "Вибрати пензель",
+  "key.mapwright.eraser": "Вибрати гумку",
+  "key.mapwright.hand": "Вибрати руку",
+  "key.mapwright.map": "Відкрити мапу",
+  "key.mapwright.pen": "Вибрати перо",
+  "key.mapwright.redo": "Повторити дію",
+  "key.mapwright.swap": "Поміняти інструмент на минулий",
+  "key.mapwright.undo": "Скасувати дію",
+  "mapwright.tool.brush": "Пензель",
+  "mapwright.tool.copy": "Копіювати",
+  "mapwright.tool.eraser": "Гумка",
+  "mapwright.tool.pan": "Скасувати вибір інструмента",
+  "mapwright.tool.pen": "Перо",
+  "mapwright.tool.pin": "Шпилька",
+  "mapwright.tool.stamp": "Мішечок зі штампами"
+}
